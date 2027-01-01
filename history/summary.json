@@ -4,11 +4,11 @@
     "url": "https://ipsilon.sgu.ru",
     "icon": "https://icons.duckduckgo.com/ip3/ipsilon.sgu.ru.ico",
     "slug": "ipsilon",
-    "status": "up",
+    "status": "down",
     "uptime": "99.44%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.52%",
-    "uptimeMonth": "99.43%",
+    "uptimeDay": "99.45%",
+    "uptimeWeek": "97.44%",
+    "uptimeMonth": "99.41%",
     "uptimeYear": "98.97%",
     "time": 1694,
     "timeDay": 2092,
@@ -42,7 +42,8 @@
       "2026-10-20": 805,
       "2026-11-03": 121,
       "2026-11-02": 240,
-      "2026-12-26": 250
+      "2026-12-26": 250,
+      "2027-01-01": 8
     }
   },
   {
@@ -51,15 +52,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/ipsilon-dev.sgu.ru.ico",
     "slug": "ipsilon-dev",
     "status": "down",
-    "uptime": "96.89%",
+    "uptime": "96.85%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "89.71%",
+    "uptimeYear": "89.51%",
     "time": 1891,
     "timeDay": 7403,
     "timeWeek": 6991,
-    "timeMonth": 6880,
+    "timeMonth": 6874,
     "timeYear": 2073,
     "dailyMinutesDown": {
       "2026-02-27": 23,
@@ -80,7 +81,7 @@
       "2026-09-16": 709,
       "2026-10-01": 30,
       "2026-10-20": 800,
-      "2027-01-01": 377,
+      "2027-01-01": 1385,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -124,16 +125,16 @@
     "url": "https://oec-static.sgu.ru/favicon.ico",
     "icon": "https://icons.duckduckgo.com/ip3/oec-static.sgu.ru.ico",
     "slug": "oec-static-sgu-ru",
-    "status": "up",
+    "status": "down",
     "uptime": "99.76%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "97.61%",
     "uptimeMonth": "99.45%",
     "uptimeYear": "99.34%",
-    "time": 936,
+    "time": 935,
     "timeDay": 1226,
     "timeWeek": 916,
-    "timeMonth": 919,
+    "timeMonth": 906,
     "timeYear": 944,
     "dailyMinutesDown": {
       "2026-03-19": 61,
@@ -158,7 +159,8 @@
       "2026-09-17": 602,
       "2026-09-16": 704,
       "2026-10-20": 795,
-      "2026-12-26": 241
+      "2026-12-26": 241,
+      "2027-01-01": 0
     }
   }
 ]
